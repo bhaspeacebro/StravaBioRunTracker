@@ -1,0 +1,10 @@
+runs = df[df['Activity Type'] == 'Run'].copy()import pandas as pd
+from datetime import datetime
+
+df = pd.read_csv('activities.csv')
+runs = df[df['Activity Type'] == 'Run']
+runs['Time'] = runs['Elapsed Time'] / 60
+runs['Date'] = pd.to_datetime(runs['Activity Date']).dt.strftime('%Y-%m-%d')
+cleaned = runs[['Distance', 'Time', 'Date']]
+cleaned.to_csv('data/cleaned.csv', index=False)
+print("✅ cleaned.csv generated with", len(cleaned), "runs.")

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Strava Bio Run Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <h1>🏃‍♂️ STRAVA BIO RUN TRACKER</h1>
+    <p>Built by <strong>Bhaskar R</strong> | Biomedical Engineering | KPRIET</p>
+    <nav>
+      <a href="#distanceChartSection">Distance</a>
+      <a href="#paceChartSection">Pace</a>
+      <a href="#hrChartSection">Heart Rate</a>
+      <a href="#calendar">Calendar</a>
+      <a href="#streaks">Streaks</a>
+      <a href="#summaries">Summaries</a>
+    </nav>
+    <button id="darkToggle">🌓 Toggle Dark Mode</button>
+  </header>
+
+  <section class="chart-section" id="distanceChartSection">
+    <h2>📏 Distance per Activity</h2>
+    <canvas id="distanceChart"></canvas>
+  </section>
+
+  <section class="chart-section" id="paceChartSection">
+    <h2>⏱️ Pace per Activity</h2>
+    <canvas id="paceChart"></canvas>
+  </section>
+
+  <section class="chart-section" id="hrChartSection">
+    <h2>❤️ Heart Rate Zones</h2>
+    <div id="hrChart"></div>
+    <div id="hrZonePieContainer"></div>
+    <div id="hrZoneTableContainer"></div>
+  </section>
+
+  <section class="chart-section" id="calendar">
+    <h2>📅 Calendar Heatmap</h2>
+  </section>
+
+  <section class="chart-section" id="streaks">
+    <h2>🔥 Streak Tracker</h2>
+  </section>
+
+  <section class="chart-section" id="summaries">
+    <h2>📊 Weekly & Monthly Summaries</h2>
+  </section>
+
+  <footer>
+    <p>Built by Bhaskar R | Biomedical Engineering | KPRIET</p>
+  </footer>
+
+  <input type="file" id="csvUpload" accept=".csv" style="position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
+  <script type="module" src="src/script.js"></script>
+</body>
+</html>
